@@ -1,0 +1,29 @@
+[project]
+name = "tangodata"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Joao Ramos",email = "joao.ramos@itv.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "requests (>=2.32.5,<3.0.0)",
+    "bs4 (>=0.0.2,<0.0.3)",
+    "certifi (>=2026.2.25,<2027.0.0)",
+    "pip-system-certs (>=5.3,<6.0)",
+    "llama-cpp-python (>=0.3.16,<0.4.0)",
+    "tqdm (>=4.67.3,<5.0.0)",
+    "duckdb (>=1.4.4,<2.0.0)",
+    "dotenv (>=0.9.9,<0.10.0)",
+    "pandas (>=3.0.1,<4.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "matplotlib (>=3.10.8,<4.0.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "tabulate (>=0.10.0,<0.11.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
